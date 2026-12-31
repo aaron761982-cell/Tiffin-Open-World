@@ -4,7 +4,7 @@ A free, independent work-in-progress Windows recreation of Tiffin, Ohio. Explore
 
 ## Download
 
-**[Latest multiplayer test: Patch 4](https://github.com/aaron761982-cell/Tiffin-Open-World/releases/tag/v0.1.0-alpha.3).** Existing players: close the game and double-click the [one-click updater](https://github.com/aaron761982-cell/Tiffin-Open-World/releases/download/v0.1.0-alpha.3/Tiffin_Patch_4.exe). It recognizes the original base, Patch 2, or Patch 3. New players: download and extract the [original base ZIP](https://github.com/aaron761982-cell/Tiffin-Open-World/releases/download/v0.1.0-alpha.1/TiffinOpenWorld_MultiplayerCombat_Alpha.zip), then use the same updater. No manual patch extraction or older update is needed.
+**[Latest multiplayer test: Patch 4.1 (automatic updates)](https://github.com/aaron761982-cell/Tiffin-Open-World/releases/tag/v0.1.0-alpha.4).** Existing players: close the game and double-click the [one-time auto-update setup](https://github.com/aaron761982-cell/Tiffin-Open-World/releases/download/v0.1.0-alpha.4/Tiffin_Auto_Update_Setup.exe). It recognizes the original base, Patch 2, Patch 3, and Patch 4. New players: download and extract the [original base ZIP](https://github.com/aaron761982-cell/Tiffin-Open-World/releases/download/v0.1.0-alpha.1/TiffinOpenWorld_MultiplayerCombat_Alpha.zip), then run the same setup. From then on, **Join Tiffin.exe** checks GitHub and installs compatible verified updates automatically before connecting. No manual patch extraction or server address is needed.
 
 ## Multiplayer
 
