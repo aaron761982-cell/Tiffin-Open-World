@@ -4,13 +4,13 @@ A free, independent work-in-progress Windows recreation of Tiffin, Ohio. Explore
 
 ## Download
 
-**[Latest multiplayer test: Patch 3](https://github.com/aaron761982-cell/Tiffin-Open-World/releases/tag/v0.1.0-alpha.2).** Starting fresh? The release notes link the original base ZIP plus the small current update. Already on Patch 2? Download the incremental Patch 3 ZIP only. Follow the release instructions and keep all game files together.
+**[Latest multiplayer test: Patch 4](https://github.com/aaron761982-cell/Tiffin-Open-World/releases/tag/v0.1.0-alpha.3).** Existing players: close the game and double-click the [one-click updater](https://github.com/aaron761982-cell/Tiffin-Open-World/releases/download/v0.1.0-alpha.3/Tiffin_Patch_4.exe). It recognizes the original base, Patch 2, or Patch 3. New players: download and extract the [original base ZIP](https://github.com/aaron761982-cell/Tiffin-Open-World/releases/download/v0.1.0-alpha.1/TiffinOpenWorld_MultiplayerCombat_Alpha.zip), then use the same updater. No manual patch extraction or older update is needed.
 
 ## Multiplayer
 
-The experimental public session supports six simultaneous players, including the host. No game account is required. Choose a display name when joining. Open **Join Tiffin.cmd** and enter the server address supplied by the host (the Playit relay, not a home IP). The host must be online.
+The experimental public session supports six simultaneous players, including the host. No game account is required. Choose a display name when joining. Double-click **Join Tiffin.exe**; it connects automatically to the public relay (not a home IP). The host must be online.
 
-The current test supports walking, global chat, basic fictional multiplayer combat and six shared arcade vehicles. Game content is unfinished and map details may not match real streets. Please report reproducible bugs and location details.
+The current test supports walking, global chat, local pause menu and minimap, basic fictional multiplayer combat and six shared arcade vehicles with responsive audio. Game content is unfinished and map details may not match real streets. Please report reproducible bugs and location details.
 
 ## Credits
 
